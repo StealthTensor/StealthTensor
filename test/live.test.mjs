@@ -111,7 +111,14 @@ test('a live panel links to the endpoint, a saved one to its file', () => {
 });
 
 test('a GitHub that never answers or keeps failing cannot hold the card back', async () => {
-  const hangs = (_url, { signal }) => new Promise((_, reject) => signal.addEventListener('abort', () => reject(signal.reason)));
+  const hangs = (_url, { signal }) =>
+    new Promise((_, reject) => {
+      const socket = setTimeout(() => {}, 5000); // an open connection keeps Node running; the abort signal alone does not
+      signal.addEventListener('abort', () => {
+        clearTimeout(socket);
+        reject(signal.reason);
+      });
+    });
   for (const fetchImpl of [hangs, async () => ({ ok: false, status: 502, text: async () => 'bad gateway' })]) {
     const started = performance.now();
     assert.equal(await (await get(handler(fetchImpl), 'activity-dark.svg')).text(), '<svg>saved</svg>');
