@@ -1,0 +1,58 @@
+{
+  "username": "StealthTensor",
+  "since": "2025-08-31",
+  "accent": "sky",
+  "live": "",
+  "hiddenPushes": ["StealthTensor", "vertex-demo", "legal-ai-demo", "Sparrow", "turnstile-solver", "Tic-Tac-Toe", "STEP-26", "smart-roomie", "JarvisAI", "web"],
+  "name": "Trinai",
+  "intro": "cs @ SRM. mostly into AI, deep learning, reverse engineering, and breaking things until they work.",
+  "now": "now: researching where ML interatomic potentials break in simulation.",
+  "introSmall": ["cs @ SRM. AI, deep learning, reverse engineering,", "and breaking things until they work."],
+  "upstream": [
+    { "repo": "docling-project/docling", "number": 3187, "project": "docling", "what": "TikZ drawings in the LaTeX reader" },
+    { "repo": "deepset-ai/haystack-core-integrations", "number": 3057, "project": "haystack integrations", "short": "haystack", "what": "Mime types in the LibreOffice converter" }
+  ],
+  "featured": [
+    {
+      "name": "Vertex",
+      "url": "https://github.com/StealthTensor/vertex-demo",
+      "art": "timetable",
+      "tech": "Go, TypeScript",
+      "what": "One app for SRM timetable, attendance and marks. 1,100+ users.",
+      "short": "SRM classes in one app"
+    },
+    {
+      "name": "legal-ai",
+      "url": "https://github.com/StealthTensor/legal-ai-demo",
+      "art": "citation",
+      "tech": "Python, TypeScript",
+      "what": "Drafts Indian legal arguments and checks every citation against the judgment.",
+      "short": "legal drafts, cited"
+    },
+    {
+      "name": "glimpse",
+      "url": "https://github.com/StealthTensor/glimpse",
+      "art": "face",
+      "tech": "Python, QML",
+      "what": "Face unlock for Linux: sudo and the lock screen, all on-device.",
+      "short": "face unlock for Linux"
+    },
+    {
+      "name": "Vitals",
+      "url": "https://github.com/StealthTensor/Vitals",
+      "art": "battery",
+      "tech": "Rust",
+      "what": "A notch for your laptop's vitals. Plug in and it becomes the battery.",
+      "short": "your laptop in a notch"
+    }
+  ],
+  "more": [
+    { "name": "ORACLE", "url": "https://github.com/StealthTensor/ORACLE", "tech": "Python", "what": "Names a face out of 2,301, or says it doesn't know", "short": "face lookup that can say no" },
+    { "name": "primer", "url": "https://github.com/StealthTensor/primer", "tech": "Python", "what": "Turns a big repo or a pile of papers into something you can study", "short": "big repos, made studyable" },
+    { "name": "Lily", "url": "https://github.com/StealthTensor/Lily", "tech": "Rust", "what": "Voice assistant that tracks screen time and guards your focus", "short": "voice, screen time, focus" }
+  ],
+  "puzzle": {
+    "summary": "those bytes say something",
+    "message": "you read the asm. that's my kind of person. let's build things."
+  }
+}

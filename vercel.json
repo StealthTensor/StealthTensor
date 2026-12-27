@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "",
+  "installCommand": "",
+  "outputDirectory": "profile",
+  "functions": {
+    "api/[card].mjs": { "includeFiles": "{fonts/**,profile.config.json,profile/activity-*.svg,profile/languages-*.svg}" }
+  }
+}
